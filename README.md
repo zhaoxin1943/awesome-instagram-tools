@@ -53,6 +53,7 @@ Tools for extracting data or downloading media content from public profiles.
 Tools for generating photos, avatars, and AI videos for Instagram posts and Reels.
 
 - [RenderPop](https://www.renderpop.app/) - Free browser-based AI image and video generator to create social media visuals, portraits, and dance motion videos without forced sign-up.
+- [SocialQ](https://socialq.richexplorer.com/) - Mac and Windows app that publishes Instagram Reels, photos, and carousels from a Google Drive folder on a schedule.
 
 ## Libraries & SDKs
 
