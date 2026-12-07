@@ -11,6 +11,7 @@
 - [Discovery & Search](#discovery--search)
 - [Tracking & Monitoring](#tracking--monitoring)
 - [Scrapers & Downloaders](#scrapers--downloaders)
+- [Account Cleanup](#account-cleanup)
 - [Content Creation & AI Tools](#content-creation--ai-tools)
 - [Libraries & SDKs](#libraries--sdks)
 - [Official Resources](#official-resources)
@@ -48,6 +49,12 @@ Tools for extracting data or downloading media content from public profiles.
 - [Osintgram](https://github.com/Datalux/Osintgram) - Offensive reconnaissance tool on Instagram profiles designed for OSINT researchers.
 - [PhantomBuster](https://phantombuster.com/automations/instagram) - Cloud-based automation tool to extract data and automate actions.
 - [Save-from.net](https://save-from.net/) - A popular web-based tool for downloading Instagram photos and videos.
+
+## Account Cleanup
+
+Tools for cleaning up your own profile.
+
+- [UnReposter](https://chromewebstore.google.com/detail/unreposter-repost-remover/nhmpbbpmbfnllcfafikcdiheoeafooba) - Chrome extension that removes your Instagram and TikTok reposts in bulk.
 
 ## Content Creation & AI Tools
 Tools for generating photos, avatars, and AI videos for Instagram posts and Reels.
