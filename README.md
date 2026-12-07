@@ -54,7 +54,7 @@ Tools for extracting data or downloading media content from public profiles.
 
 Tools for cleaning up your own profile.
 
-- [UnReposter](https://chromewebstore.google.com/detail/unreposter-repost-remover/nhmpbbpmbfnllcfafikcdiheoeafooba) - Chrome extension that removes your Instagram and TikTok reposts in bulk.
+- [UnReposter](https://unreposter.com/) - Removes your Instagram and TikTok reposts in bulk. Chrome extension, iOS, and Android.
 
 ## Content Creation & AI Tools
 Tools for generating photos, avatars, and AI videos for Instagram posts and Reels.
