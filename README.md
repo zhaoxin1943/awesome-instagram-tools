@@ -53,6 +53,7 @@ Tools for extracting data or downloading media content from public profiles.
 Tools for generating photos, avatars, and AI videos for Instagram posts and Reels.
 
 - [RenderPop](https://www.renderpop.app/) - Free browser-based AI image and video generator to create social media visuals, portraits, and dance motion videos without forced sign-up.
+- [Omni Video](https://omni-video.com/) - Browser-based AI video generator and [AI image editor](https://omni-video.com/ai-image-editor) for creating short-form Reels, product visuals, and social posts.
 
 ## Libraries & SDKs
 
