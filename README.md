@@ -52,6 +52,7 @@ Tools for extracting data or downloading media content from public profiles.
 ## Content Creation & AI Tools
 Tools for generating photos, avatars, and AI videos for Instagram posts and Reels.
 
+- [Best IG Captions](https://bestigcaptions.com/instagram-caption-generator/) - Free caption generator and copy-ready caption library for Instagram posts.
 - [RenderPop](https://www.renderpop.app/) - Free browser-based AI image and video generator to create social media visuals, portraits, and dance motion videos without forced sign-up.
 
 ## Libraries & SDKs
