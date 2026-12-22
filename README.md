@@ -124,6 +124,8 @@ Tools for generating photos, avatars, and AI videos for Instagram posts and Reel
 
 - [RenderPop](https://www.renderpop.app/) - Free browser-based AI image and video generator to create social media visuals, portraits, and dance motion videos without forced sign-up.
 
+- [hit](https://github.com/viftode4/hit) - Command-line toolset that checks and renders Reels, and reads Instagram insights through the official API.
+
 ## Libraries & SDKs
 
 Frameworks and libraries for building Instagram-related applications.
