@@ -105,6 +105,8 @@ Tools for searching profiles, hashtags, influencer metrics, and discovering targ
 Analytics suites for monitoring creator growth, engagement rates, and campaign performance. For public follow-change tools, see [Recent Following & Follower Trackers](#recent-following--follower-trackers).
 
 - [Iconosquare](https://pro.iconosquare.com/) - Professional analytics and management platform for Instagram.
+- [hit](https://github.com/viftode4/hit) - Command-line toolset that reads account insights through Instagram's official API, checks Reel specs, and publishes only after owner approval.
+- [RecentFollowed](https://recentfollowed.net/en) - Tool for discovering and inspecting recently followed Instagram accounts for monitoring and profile research.
 - [Social Blade](https://socialblade.com/instagram/) - Track public statistics for Instagram accounts including follower growth and engagement estimates.
 - [Squarelovin](https://squarelovin.com/instagram-analytics/) - Detailed Instagram analytics and visual marketing tool.
 
