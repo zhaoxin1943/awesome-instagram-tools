@@ -54,6 +54,7 @@ Tools for inspecting who a public Instagram account follows or monitoring follow
 | --- | --- | --- | --- | --- |
 | [CheckRecent](https://checkrecent.com/) | Public follow list viewer with snapshot framing | No | Limited free preview; paid tiers for expanded lists | Distinguishes snapshots from full history |
 | [DolphinRadar](https://www.dolphinradar.com/) | Recurring activity reports & follow tracking | No | Limited preview; paid monthly/annual subscriptions | Tracks from monitoring start date |
+| [FollowerChange](https://followerchange.com/non-followers) | Browser-only comparison of your own Instagram follower export (own-export-only; no public-profile lookup) | No | Permanently free | No follow dates; compares only the lists in your own export |
 | [IGExport (Recent Follow)](https://igexport.com/en/recent-follow/) | Advertises newest-first list + CSV export extension | No (web lookup) | Free preview; paid plans for full lists/exports | Order is not independently verified |
 | [IGViewer Following Viewer](https://www.igrecent.com/instagram-following-viewer) | Paginated current lookup (up to 50/page) + optional 7-day daily snapshot tracking | No | Free count preview; prepaid credits (monthly or one-time packs, non-expiring) | Explicitly notes list order does not prove past follow dates |
 | [Klupt](https://klupt.io/) | Advertises newest-first ordering + hourly checks & alerts | No (public profiles) | Blurred preview; weekly/quarterly Pro subscription | Notes Instagram does not share pre-check dates |
