@@ -122,6 +122,7 @@ Tools for extracting public data or downloading permitted media content from pub
 
 Tools for generating photos, avatars, and AI videos for Instagram posts and Reels.
 
+- [Instatools](https://instatools.net/tools/) - Free browser tools for turning public Reels up to 3 minutes into TXT, SRT, or VTT transcripts, making Highlight covers, splitting photos into grids, and checking Reel safe zones, with no account.
 - [RenderPop](https://www.renderpop.app/) - Free browser-based AI image and video generator to create social media visuals, portraits, and dance motion videos without forced sign-up.
 
 ## Libraries & SDKs
