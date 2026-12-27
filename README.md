@@ -123,6 +123,7 @@ Tools for extracting public data or downloading permitted media content from pub
 Tools for generating photos, avatars, and AI videos for Instagram posts and Reels.
 
 - [RenderPop](https://www.renderpop.app/) - Free browser-based AI image and video generator to create social media visuals, portraits, and dance motion videos without forced sign-up.
+- [Sofia](https://www.sofia-post.com/en/integrations/whatsapp) - Draft Instagram captions from photos sent through WhatsApp and schedule posts after review.
 
 ## Libraries & SDKs
 
