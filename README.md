@@ -122,6 +122,7 @@ Tools for extracting public data or downloading permitted media content from pub
 
 Tools for generating photos, avatars, and AI videos for Instagram posts and Reels.
 
+- [LobbyClip](https://www.lobbyclip.com/) - Creates short Hotel Lobby-style duo videos from two photos, with portrait MP4 exports for sharing as social clips.
 - [RenderPop](https://www.renderpop.app/) - Free browser-based AI image and video generator to create social media visuals, portraits, and dance motion videos without forced sign-up.
 
 ## Libraries & SDKs
