@@ -107,6 +107,7 @@ Analytics suites for monitoring creator growth, engagement rates, and campaign p
 - [Iconosquare](https://pro.iconosquare.com/) - Professional analytics and management platform for Instagram.
 - [Social Blade](https://socialblade.com/instagram/) - Track public statistics for Instagram accounts including follower growth and engagement estimates.
 - [Squarelovin](https://squarelovin.com/instagram-analytics/) - Detailed Instagram analytics and visual marketing tool.
+- [Unfollowers Checker](https://unfollowerschecker.com/instagram) - Open-source browser script that lists the accounts you follow that don't follow you back, without a password or app.
 
 ## Scrapers & Downloaders
 
