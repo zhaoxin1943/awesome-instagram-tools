@@ -35,6 +35,7 @@ Browser-based viewers for checking public Instagram profiles, posts, Reels, High
 | [InSnoop](https://insnoop.com/) | Active Stories, Highlights | No | Free lightweight Story viewer | Active (HTTP 200) |
 | [Mollygram](https://mollygram.com/) | Stories, Highlights, Reels, public profiles | No | Free web viewer (multi-language) | Active (HTTP 200) |
 | [StoriesIG](https://storiesig.com/) | Stories, Highlights, Reels, posts | No | Free web viewer and downloader | Active (HTTP 200) |
+| [StoryLurk Post Viewer](https://storylurk.com/instagram-post-viewer/) | Photos, videos, carousel posts | No | Free web viewer | Active (HTTP 200) |
 
 > **Deprecated / redirected domain note:** `www.picuki.com` redirected to `www.tikvib.com` (a TikTok viewer) during December 2026 checks and is no longer listed as an active Instagram viewer.
 
@@ -45,6 +46,7 @@ Browser-based viewers for checking public Instagram profiles, posts, Reels, High
 - [InSnoop](https://insnoop.com/) - Lightweight anonymous Story and Highlight viewer for public Instagram accounts.
 - [Mollygram](https://mollygram.com/) - Multi-language web viewer for watching public Instagram Stories and Highlights without logging in.
 - [StoriesIG](https://storiesig.com/) - Free web-based viewer and downloader for active public Stories and Highlights.
+- [StoryLurk Post Viewer](https://storylurk.com/instagram-post-viewer/) - Browse photo, video, and carousel posts by public Instagram username without signing in.
 
 ## Recent Following & Follower Trackers
 
