@@ -107,6 +107,7 @@ Analytics suites for monitoring creator growth, engagement rates, and campaign p
 - [Iconosquare](https://pro.iconosquare.com/) - Professional analytics and management platform for Instagram.
 - [Social Blade](https://socialblade.com/instagram/) - Track public statistics for Instagram accounts including follower growth and engagement estimates.
 - [Squarelovin](https://squarelovin.com/instagram-analytics/) - Detailed Instagram analytics and visual marketing tool.
+- [TokPortal MCP](https://developers.tokportal.com/mcp) - Schedule posts and track results on TikTok and Instagram accounts operated by human managers.
 
 ## Scrapers & Downloaders
 
