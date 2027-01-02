@@ -121,6 +121,7 @@ Tools for extracting public data or downloading permitted media content from pub
 ## Content Creation & AI Tools
 
 Tools for generating photos, avatars, and AI videos for Instagram posts and Reels.
+- [GenPlenty](https://genplenty.com/) - Animate a product photo with a camera move to create a short clip for a Reel.
 
 - [RenderPop](https://www.renderpop.app/) - Free browser-based AI image and video generator to create social media visuals, portraits, and dance motion videos without forced sign-up.
 
